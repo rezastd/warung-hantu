@@ -14,6 +14,18 @@ specific Indonesian dish can bring it back.
 Open `index.html` in a browser (or serve the folder, e.g. `npx serve .`).
 No build step, no dependencies — `client.js` + `logic.js` are plain ES modules.
 
+## Deploy (Cloudflare Worker + Static Assets)
+
+```sh
+mkdir -p dist/assets
+cp index.html client.js logic.js style.css dist/
+cp assets/cover.png assets/icon.svg dist/assets/
+npx wrangler deploy
+```
+
+Live: https://warung-hantu.reza-setiadibs.workers.dev
+(`wrangler.json` sets `assets.directory = ./dist`; `dist/` is gitignored.)
+
 ## How to play
 
 1. A ghost shows a **memory bubble** (memory + dish + station).
