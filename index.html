@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<title>Warung Hantu</title><link rel="icon" href="./assets/icon.svg"><link rel="stylesheet" href="./style.css"></head>
+<body>
+<div id="frame">
+  <canvas id="game" aria-label="Warung Hantu"></canvas>
+  <div id="flash"></div>
+  <header id="topbar">
+    <span id="hudNight">🌙 Malam 1/7</span>
+    <span id="hudIsland">Desa (Kampung)</span>
+    <span id="hudCoins">🪙 0</span>
+    <span id="hudStars">⭐ 0</span>
+  </header>
+  <section id="ghosts" aria-label="Hantu"></section>
+  <section id="stations">
+    <button id="st-wok" class="station">🔥<b>WOK</b><i>1</i><span class="haunt" hidden>Haunt</span></button>
+    <button id="st-grill" class="station">🍢<b>GRILL</b><i>2</i><span class="haunt" hidden>Haunt</span></button>
+    <button id="st-racik" class="station">🥄<b>RACIK</b><i>3</i><span class="haunt" hidden>Haunt</span></button>
+  </section>
+  <button id="api">🐉 <b>Api</b> <span id="apiEnergy">❤️</span></button>
+  <button id="tuyul" hidden>👶🏻 TUYUL <b id="tuyulTaps">0/3</b></button>
+  <section id="buffer" aria-label="Masakan">
+    <span id="bufSlots">🍽️ · · ·</span>
+    <span id="bufDish">Tap bahan berurutan…</span>
+    <div id="rasaBars"></div>
+  </section>
+  <section id="serveRow">
+    <button id="serve">🍛 SAJI! <small>Space</small></button>
+    <button id="hint">👵 Nenek <small>R · <span id="hintN">3</span></small></button>
+    <button id="pause">⏸</button>
+  </section>
+  <section id="tray" aria-label="Bahan"></section>
+  <section id="rasaPanel"></section>
+  <p id="hintBubble" hidden></p>
+  <p id="toast" aria-live="polite"></p>
+  <section id="card">
+    <h1 id="card-title">👻 WARUNG HANTU</h1>
+    <p id="card-sub">Ara mewarisi Warung Nenek. Tengah malam, hantu datang dengan satu memori yang hilang — masak satu hidangan yang tepat, sebelum lilin habis. Tap untuk mulai.</p>
+    <button id="start">🌙 BUKA WARUNG</button>
+  </section>
+  <section id="dayCard" hidden>
+    <h2 id="day-title">☀️ Siang — 2 manusia datang!</h2>
+    <div id="dayHumans"></div>
+    <div id="dayShop"></div>
+    <button id="dayNext">🌙 Malam Berikutnya</button>
+  </section>
+</div>
+<script type="module" src="./client.js"></script>
+</body></html>

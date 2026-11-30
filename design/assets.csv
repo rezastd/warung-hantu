@@ -1,0 +1,4 @@
+asset,source,license,cost,role/status
+all art (warung, ghosts, food, islands),procedural canvas/DOM in client.js,original,0,no external assets per user brief
+all music/SFX,procedural Web Audio in client.js,original,0,gamelan-lofi + sizzle + ding synth, no samples
+icon.svg,starter public asset,original,0,unchanged favicon
